@@ -7,20 +7,20 @@
 <meta name="description" content="Piyusha Kadam, AI engineer building RAG, speech and evaluation systems that ship.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #f2ece2;
     --paper: #fdfbf7;
-    --ink: #33302d;
-    --muted: #6f6862;
+    --ink: #3a2f30;
+    --muted: #74686a;
     --line: #e4dbcd;
-    --accent: #b0715a;
-    --accent-soft: #f0ddd2;
-    --blush: #f4e2d6;
+    --accent: #a86b72;
+    --accent-soft: #f0dcdc;
+    --blush: #f3dfdf;
     --sage: #ece2d1;
-    --serif: "Fraunces", Georgia, serif;
-    --sans: "Inter", system-ui, sans-serif;
+    --serif: "Playfair Display", Georgia, serif;
+    --sans: "Lato", system-ui, sans-serif;
     --mono: "JetBrains Mono", ui-monospace, monospace;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -69,7 +69,7 @@
   }
   h1 em { font-style: italic; color: var(--accent); }
   .lede { margin-top: 26px; max-width: 620px; font-size: 19px; color: var(--muted); }
-  .lede strong { color: var(--ink); font-weight: 500; }
+  .lede strong { color: var(--ink); font-weight: 700; }
   .cta { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; }
   .btn {
     display: inline-flex; align-items: center; gap: 8px;
@@ -78,7 +78,7 @@
     border: 1px solid #d9c6b4; transition: all .2s;
   }
   .btn.solid { background: var(--accent); border-color: var(--accent); color: #fff; }
-  .btn.solid:hover { background: #985d48; border-color: #985d48; }
+  .btn.solid:hover { background: #8f565d; border-color: #8f565d; }
   .btn.ghost:hover { background: var(--accent-soft); }
 
   /* sections */
@@ -93,14 +93,14 @@
     background: var(--paper); border: 1px solid var(--line); border-radius: 18px;
     padding: 30px 32px; transition: transform .25s, box-shadow .25s, border-color .25s;
   }
-  .card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px -20px rgba(110, 70, 45, .22); border-color: #dcc9b8; }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px -20px rgba(110, 60, 70, .22); border-color: #dcc9b8; }
   .card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
   .card h3 { font-family: var(--serif); font-weight: 600; font-size: 23px; line-height: 1.25; }
   .date { font-family: var(--mono); font-size: 12.5px; color: var(--muted); white-space: nowrap; }
   .card p { margin-top: 10px; color: var(--muted); }
   .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
   .stat {
-    background: var(--accent-soft); color: #8a5340;
+    background: var(--accent-soft); color: #8a4f57;
     font-family: var(--mono); font-size: 12.5px; padding: 5px 11px; border-radius: 8px;
   }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
@@ -148,6 +148,7 @@
     nav ul { gap: 16px; }
     nav ul li.hide-sm { display: none; }
     header.hero { padding-top: 64px; padding-bottom: 48px; }
+    h1 br { display: none; }
     .card { padding: 24px 22px; }
     .row { grid-template-columns: 1fr; gap: 4px; }
     .skills { grid-template-columns: 1fr; }
@@ -171,7 +172,7 @@
 <main id="top">
   <header class="hero wrap">
     <p class="eyebrow reveal">AI Engineer · Kent, Ohio</p>
-    <h1 class="reveal">Hi, I'm Piyusha.<br>I build AI that <em>ships</em><br>and can prove it works.</h1>
+    <h1 class="reveal">Hi, I'm Piyusha. <br>I build AI that <em>ships</em> <br>and can prove it works.</h1>
     <p class="lede reveal">I build LLM applications end to end: <strong>retrieval-augmented generation</strong>, <strong>real-time speech</strong> and the <strong>evaluations</strong> that show they hold up, deployed on Google Cloud. M.S. in Artificial Intelligence from Kent State University.</p>
     <div class="cta reveal">
       <a class="btn solid" href="#work">See my work ↓</a>
